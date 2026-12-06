@@ -246,5 +246,6 @@ exact revisions and adaptation notes are recorded in [upstream sources](docs/UPS
 and [upstream-lock.json](upstream-lock.json). Concrete is a separate consumer,
 not a dependency of this backend.
 
-Original project code is [MIT licensed](LICENSE). Retained upstream code and
-configuration keep their respective licenses; see `LICENSES/` and `third_party/`.
+Original project material is available under either the [MIT License](LICENSE-MIT) or the [Apache License 2.0](LICENSE-APACHE), at your option.
+
+Retained upstream sources, adapted QBE portions and Concrete-derived configuration keep their original terms. See [upstream sources](docs/UPSTREAM.md) and [license notices](LICENSES/).
