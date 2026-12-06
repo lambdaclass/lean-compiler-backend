@@ -61,4 +61,4 @@ and its SHA-256. Checks reject any missing, extra or modified vendored file.
 Do not edit those snapshots as if they were original project code. Keep adapted
 implementations in project modules, attribute their sources and document which
 behavior is preserved, changed or unsupported. Original project code uses the
-root MIT license; upstream material keeps the license stated above.
+MIT or Apache-2.0 at your option; upstream material keeps the license stated above.
